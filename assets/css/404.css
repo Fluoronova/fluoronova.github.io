@@ -1,0 +1,41 @@
+.page-not-found {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 6rem 1rem 2rem;
+}
+
+.page-not-found-content {
+  max-width: 1200px;
+  width: 100%;
+  padding: 2rem;
+  text-align: center;
+}
+
+.page-not-found-content h2 {
+  margin: 0 0 0.5rem;
+}
+
+.page-not-found-content h3 {
+  margin: 0 0 0.5rem;
+}
+
+.page-not-found-content img {
+  margin: 0 0 1rem;
+}
+
+.page-not-found-content p {
+  margin: 0 0 1.5rem;
+}
+
+.page-not-found-content a {
+    color: var(--text-color);
+  text-decoration: underline;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.page-not-found-content a:hover {
+  color: #8c14fd;
+}
